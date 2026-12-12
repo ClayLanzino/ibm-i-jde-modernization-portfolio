@@ -62,7 +62,7 @@ A modern **IBM i (DB2/400)** integration pipeline built with **Free-Format RPGLE
 1. **Database Setup:** Execute 'sql/jde_ap_setup.sql' via IBM i Access Client Solutions (ACS) *Run SQL Scripts* to create the JDE tables and sample records.
 2. **Compile the RPGLE Program:**
    ```cl
-   CRTSQLRPGI OBJ(YOURLIB/JDEESC11) SRCFILE(YOURLIB/QRPGLESRC) SRCMBR(JDEAPLIST) COMMIT(*NONE) DBGVIEW(*SOURCE)
+   CRTSQLRPGI OBJ(YOURLIB/JDEESC11) SRCFILE(YOURLIB/QRPGLESRC) SRCMBR(JDEESC11) COMMIT(*NONE) DBGVIEW(*SOURCE)
    ```
 3. **Execute Program:**
    ```cl
