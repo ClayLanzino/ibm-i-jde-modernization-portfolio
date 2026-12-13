@@ -1,0 +1,42 @@
+# ==========================================
+# Python Byte-compiled / optimized files
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ==========================================
+# Environments & Virtual Environments
+# ==========================================
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# ==========================================
+# PyCharm / VS Code IDE Settings
+# ==========================================
+.idea/
+.vscode/
+*.swp
+
+# ==========================================
+# Project Specific Data & Outputs
+# ==========================================
+# Ignore generated test files (CSV and JSON)
+# to avoid uploading real or test data to the repository
+jde_ap_open_invoices.csv
+jde_ap_payload.json
+
+# Ignore Excel files (in case you use the other integration)
+*.xls
+*.xlsx
+
+# ==========================================
+# OS generated files
+# ==========================================
+.DS_Store
+Thumbs.db
