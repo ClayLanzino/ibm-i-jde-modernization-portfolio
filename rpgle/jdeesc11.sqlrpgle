@@ -24,7 +24,7 @@
            FixNbr(*Zoned: *InputPacked) DatFmt(*ISO);
 
       //-------------------------------------------------------------------------
-      // Constants & Variable Declarations
+      //  Constants, Variables Declarations & Data Structures
       //-------------------------------------------------------------------------
        Dcl-C C_IFS_PATH    '/home/CLANZINO/jde_ap_open_invoices.csv';
        Dcl-C C_QUOTE       '"';
