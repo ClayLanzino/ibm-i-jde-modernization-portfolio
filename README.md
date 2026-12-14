@@ -1,5 +1,6 @@
 # IBM i (AS/400) JD Edwards AP Extraction & Python Integration
-![Repo Views](https://komarev.com/ghpvc/?username=ClayLanzino-ibm-i-jde-modernization-portfolio&color=052FAD&style=for-the-badge&label=REPO+VIEWS)
+![Repo Views](https://komarev.com/ghpvc/?username=ClayLanzino-jde-modern&color=052FAD&style=for-the-badge&label=REPO+VIEWS)
+
 
 A modern **IBM i (DB2/400)** integration pipeline built with **Free-Format RPGLE**, **Embedded SQL**, and **Python**. This project extracts open Accounts Payable (A/P) transactions from a simulated **JD Edwards (JDE)** ERP database, converts legacy Julian dates ('CYYDDD') to ISO format, exports a UTF-8 CSV directly to the **Integrated File System (IFS)**, and transforms the dataset into a REST-ready JSON payload via Python.
 
