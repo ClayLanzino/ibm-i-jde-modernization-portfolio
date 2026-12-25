@@ -76,6 +76,7 @@ A modern **IBM i (DB2/400)** integration pipeline built with **Free-Format RPGLE
 4. **Run Python Transformation (Optional - via PASE 'QP2TERM' or local):**
    ```bash
    python3 process_jde_ap.py
+   python3 process_jde_reports.py
    ```
 
 ---
