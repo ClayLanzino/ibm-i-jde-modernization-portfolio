@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>📊 AP Report - JDE</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; background: #f4f6f9; }
+        h1 { color: #1f4e78; }
+        .resumen { background: white; padding: 15px; border-radius: 8px; margin-bottom: 20px; }
+        table { width: 100%; border-collapse: collapse; background: white; }
+        th, td { border: 1px solid #ddd; padding: 8px; text-align: left; font-size: 13px; }
+        th { background: #1f4e78; color: white; }
+        tr:nth-child(even) { background: #f9f9f9; }
+        .monto { text-align: right; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <h1>📊 Accounts Payable Report (Open AP)</h1>
+    <div class="resumen">
+        <p>🖥️ <strong>Source System:</strong> IBM i (DB2/400) - JD Edwards AP</p>
+        <p>📦 <strong>Total Documents:</strong> 4</p>
+        <p>💰 <strong>Grand Total Open Balance:</strong>
+           <span style="color:#c00000;font-size:18px;">$4,350.00</span></p>
+        <h3>🏢 Summary by Company:</h3>
+        <ul><li>🏢 <strong>00001 - Compañía Matriz:</strong> 💵 $3,550.00</li><li>🏢 <strong>00002 - Sucursal Norte:</strong> 💵 $800.00</li></ul>
+    </div>
+    <table>
+        <thead>
+            <tr>
+                <th>🏢 Company</th><th>Company Name</th><th>🆔 Supplier ID</th><th>Supplier</th>
+                <th>📄 Doc Type</th><th>🔢 Document</th><th>📅 Invoice Date</th>
+                <th>⏰ Due Date</th><th>💵 Open Amount</th>
+            </tr>
+        </thead>
+        <tbody>
+            
+        <tr>
+            <td>🏢 00001</td>
+            <td>Compañía Matriz</td>
+            <td>🆔 2002</td>
+            <td>Packaging Partners</td>
+            <td>📄 PV</td>
+            <td>🔢 5002</td>
+            <td>📅 2026-12-01</td>
+            <td>⏰ 2026-12-31</td>
+            <td class="monto">💵 $2,300.00</td>
+        </tr>
+        
+        <tr>
+            <td>🏢 00001</td>
+            <td>Compañía Matriz</td>
+            <td>🆔 2001</td>
+            <td>Steel Supply Co</td>
+            <td>📄 PV</td>
+            <td>🔢 5001</td>
+            <td>📅 2026-11-30</td>
+            <td>⏰ 2026-12-30</td>
+            <td class="monto">💵 $1,500.00</td>
+        </tr>
+        
+        <tr>
+            <td>🏢 00001</td>
+            <td>Compañía Matriz</td>
+            <td>🆔 2001</td>
+            <td>Steel Supply Co</td>
+            <td>📄 PD</td>
+            <td>🔢 5004</td>
+            <td>📅 2026-12-03</td>
+            <td>⏰ 2027-01-02</td>
+            <td class="monto">💵 $-250.00</td>
+        </tr>
+        
+        <tr>
+            <td>🏢 00002</td>
+            <td>Sucursal Norte</td>
+            <td>🆔 2001</td>
+            <td>Steel Supply Co</td>
+            <td>📄 PV</td>
+            <td>🔢 5003</td>
+            <td>📅 2026-12-02</td>
+            <td>⏰ 2027-01-01</td>
+            <td class="monto">💵 $800.00</td>
+        </tr>
+        
+        </tbody>
+    </table>
+</body>
+</html>
