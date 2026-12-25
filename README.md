@@ -53,7 +53,9 @@ A modern **IBM i (DB2/400)** integration pipeline built with **Free-Format RPGLE
 ├── rpgle/
 │   └── JDEESC11.sqlrpgle        # Main Free-Format RPGLE + Embedded SQL extraction program
 ├── python/
-│   └── process_jde_ap.py         # Python script to parse IFS CSV and generate JSON summary
+│   └── process_jde_ap.py         # Python script to parse IFS CSV and generate JSON summary 
+|   └── process_jde_reports.py    # Reads jde_ap_payload.json and generates: 
+|                                 # 1. reporte_ap.html  (web view for quick reading) 2. reporte_ap.xlsx  (formatted Excel for end users)
 └── README.md
 ```
 
